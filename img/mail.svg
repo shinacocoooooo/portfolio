@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name=" レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 39 39">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #293647;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <circle class="cls-2" cx="19.5" cy="19.5" r="19.5"/>
+  <g>
+    <path class="cls-1" d="m25.5,23.01c0,.55-.44.99-.99.99h-10.02c-.55,0-.99-.44-.99-.99v-7.02c0-.13.03-.24.07-.35l5.58,5.63c.09.1.22.15.36.15s.26-.05.36-.15l5.58-5.63c.04.11.07.23.07.35v7.02h0Z"/>
+    <path class="cls-1" d="m14.49,15h10.02s.09,0,.14.01l-5.15,5.19-5.15-5.19s.09-.01.14-.01h0Z"/>
+  </g>
+</svg>
